@@ -1,7 +1,7 @@
 Summary: 	Enlightenment DR 17 themes
 Name: 		e17_themes
 Version: 	0.2
-Release: 	4
+Release: 	5
 License: 	BSD
 Group: 		Graphical desktop/Enlightenment
 URL:		https://exchange.enlightenment.org/theme/
